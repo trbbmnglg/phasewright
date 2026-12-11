@@ -2,12 +2,11 @@
 
 ## Status
 
-In progress. It is not released yet, and this page lists what is built so far ([releases.json](https://github.com/trbbmnglg/phasewright/blob/main/releases.json)). The version is the git tag.
+Shipped on 2026-12-11 ([releases.json](https://github.com/trbbmnglg/phasewright/blob/main/releases.json)). The version is the git tag.
 
 ## What shipped
 
-Built so far (the release is in progress):
-
+- **Ten stack skills**: [React 18](https://github.com/trbbmnglg/phasewright/blob/main/skills/react-18/SKILL.md), [Vite 6](https://github.com/trbbmnglg/phasewright/blob/main/skills/vite-6/SKILL.md), [Tailwind CSS 3](https://github.com/trbbmnglg/phasewright/blob/main/skills/tailwind-css-3/SKILL.md), [React Router 7](https://github.com/trbbmnglg/phasewright/blob/main/skills/react-router-7/SKILL.md), [Node 22+ with Express 5](https://github.com/trbbmnglg/phasewright/blob/main/skills/express-5/SKILL.md), [SQLite from Node](https://github.com/trbbmnglg/phasewright/blob/main/skills/sqlite/SKILL.md), [Vitest 5](https://github.com/trbbmnglg/phasewright/blob/main/skills/vitest-5/SKILL.md), [Playwright 1.63](https://github.com/trbbmnglg/phasewright/blob/main/skills/playwright/SKILL.md), [Testing Library for React](https://github.com/trbbmnglg/phasewright/blob/main/skills/testing-library/SKILL.md), [ESLint flat config](https://github.com/trbbmnglg/phasewright/blob/main/skills/eslint/SKILL.md). Each is one `SKILL.md` of numbered rules with the reason for each, a bad and good pair, a worked example, constraints, limitations, version gates and dated sources from official documentation. They check the installed version first and say which rules need which release (for example React 18 against 19, Vite 6.4.6 as the security floor, Tailwind 3 against 4, React Router 7 in component mode, `node:sqlite` still experimental, Vitest 5 changes from 4, Playwright 1.63 against 1.64 and 1.65, ESLint 9 against 10). Each was fact-checked against its sources on 2026-12-11 and carries three evals in `evals/`. The evals are written and have not been run. They also appear in [Library skills and agents](Library-skills-and-agents).
 - **phased-shipping, plugin version 0.12.0** ([plugin.json](https://github.com/trbbmnglg/phasewright/blob/main/plugins/phased-shipping/.claude-plugin/plugin.json)): one approval ships. The plan's ship block runs in one script in the main session, bound to the previewed commands and code, with one permission prompt. See [Speed](Speed#shipping) and the [CHANGELOG](https://github.com/trbbmnglg/phasewright/blob/main/plugins/phased-shipping/CHANGELOG.md).
 - **phased-shipping, plugin version 0.12.1** ([plugin.json](https://github.com/trbbmnglg/phasewright/blob/main/plugins/phased-shipping/.claude-plugin/plugin.json)): the rule that stops a script call for an empty or drive-root value now names `C:`, `C:/` and a `\\server\share` share and says to check the value as given and again after a trailing separator is dropped; every skill that states it says the same. The test checker for the skills' command lines catches more unsafe shapes. No guard rule changed. See the [CHANGELOG](https://github.com/trbbmnglg/phasewright/blob/main/plugins/phased-shipping/CHANGELOG.md).
 - **free-resources, plugin version 0.3.1** ([plugin.json](https://github.com/trbbmnglg/phasewright/blob/main/plugins/free-resources/.claude-plugin/plugin.json)): the skill states the same rule for an empty or drive-root value. The plugin has no changelog; the [Free resources](Free-resources) page says what shipped when.
@@ -15,5 +14,6 @@ Built so far (the release is in progress):
 
 ## Notes
 
-- This page changes as the release is built. Release bookkeeping happens when it ships.
+- Plugin versions in this release: phased-shipping 0.12.1 and free-resources 0.3.1.
+- The rest of the planned v1.2.0 work (evals for the older items, reviewer agents, security checks by default, trustworthy history, operate and rollout, plan import, a test-first gate and more harnesses) moves to the next release, [v1.3.0 Camalaniugan](https://github.com/trbbmnglg/phasewright/blob/main/releases.json).
 - Previous release: [v1.1.2 Calayan](Release-1.1.2-Calayan).

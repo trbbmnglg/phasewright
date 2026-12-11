@@ -3,11 +3,16 @@
 # Written by `node scripts/test-inventory.mjs --write` (it changes only this platform's status) and checked by `npm run verify`.
 # Edit by hand only to record another platform's status: a test that disappears, or is newly skipped, fails the full verify.
 # tests: 1203
+linux:run,win32:skip	backups: a .gitignore that is a folder or a link fails closed (exit 1, nothing written; the link part is skipped where links cannot be made)
+linux:run,win32:skip	backups: a .original that is a symlink is refused and its target is never written (skipped where symlinks cannot be made)
 linux:run,win32:skip	fix round 4 (7r), M2: a job left running by a command dies with its process group (POSIX, the real bash)
+linux:run,win32:skip	free-resources bin: the peaks store refuses a link and leaves its target alone
 linux:run,win32:skip	free-resources linux: a live measure run records the peak of a real command on Linux and macOS
 linux:run,win32:skip	free-resources linux: a live scan of this machine reads real processes, finds itself in use, and prints nothing unsafe
+linux:run,win32:skip	restore: a backup that is a symlink is not listed and cannot be restored (skipped where symlinks cannot be made)
 linux:run,win32:skip	the Release name step titles a listed tag and fails an unlisted one
 linux:run,win32:skip	the release zip step puts an agent's Codex and Antigravity versions next to its Claude file
+linux:run,win32:skip	use-case-discovery csv: a linked input or output is refused
 linux:skip,win32:run	measure CLI: a child that holds about 150 MB records a tree peak of at least 100 MB
 linux:skip,win32:run	measure CLI: a command's stdout is passed through untouched, and --json goes to stderr
 linux:skip,win32:run	measure CLI: the command's exit code becomes ours and the record carries exit_code 7
@@ -143,9 +148,7 @@ run	an unquoted lookalike is not a command: arguments stay arguments
 run	an unterminated quote does not hide the rest of the text
 run	backups: .prev is the file's bytes before the most recent set after each run, and a refused set leaves it alone
 run	backups: LF and CRLF files - every copy is byte-identical to what it copied, and the new text keeps its endings
-run	backups: a .gitignore that is a folder or a link fails closed (exit 1, nothing written; the link part is skipped where links cannot be made)
 run	backups: a .original that is a directory makes every write fail closed, with the roadmap byte-identical
-run	backups: a .original that is a symlink is refused and its target is never written (skipped where symlinks cannot be made)
 run	backups: a dated name that already exists, a temp file that already exists and a .prev that is a directory all fail closed
 run	backups: an existing .gitignore in the folder is never modified; a content other than '*' gets a warning, exactly '*' does not
 run	backups: changed while writing - set, standardize --write and restore --write stop with the exact message and leave the injected change
@@ -412,7 +415,7 @@ run	fix round 5 (7r), A: a ref of origin that changes after a rollback line is r
 run	fix round 5 (7r), A: origin's refs that can't be read after a passing check stop the run (exit 3) and roll nothing back
 run	fix round 5 (7r), B: a background job behind shell options (bash --norc -c '... &') is refused before anything runs: exit 2, and origin is unchanged later (the real scripts)
 run	fix round 5 (7r), B: the background refusal reads through folders, .exe, wrapper option values and shell options, and nohup, setsid, disown and coproc count as any plain word
-run	fix round 5 (7r): the docs say a passing check is never rolled back, that a program which detaches itself can push after the last ref check, what the lockfile exemption skips, and that v1.2.0 is built so far
+run	fix round 5 (7r): the docs say a passing check is never rolled back, that a program which detaches itself can push after the last ref check, what the lockfile exemption skips, and that the v1.2.0 page says it shipped
 run	fix round 5 (7r): the log tail withholds a token cut by a string sequence (DCS, APC, PM, SOS, OSC), hidden by a carriage-return overwrite, split by a tab or percent-encoded, and leaves progress output alone
 run	fix round 6 (7r), B1: a background job behind a quoted -c or an escaped & is refused before anything runs (exit 2), and no tag appears later (the real scripts)
 run	fix round 6 (7r), B1: a shell's -c or its command text written with a quote or a backslash is read as bash reads it, and refused when it can't be (fail closed)
@@ -432,7 +435,6 @@ run	free-resources bin: helpers resolve to fixed absolute paths, never through P
 run	free-resources bin: helpers start from a fixed folder with no shell; Windows drops other spellings of a variable it sets
 run	free-resources bin: no script starts a program by a bare name, through a shell flag, or through ComSpec
 run	free-resources bin: the peaks store is never written inside the project folder
-run	free-resources bin: the peaks store refuses a link and leaves its target alone
 run	free-resources bin: the peaks store refuses a second name for another file and leaves that file alone
 run	free-resources bin: the plugin is at 0.3.1, and the README and wiki say what changed in 0.1.2 and since
 run	free-resources canonical: paths are turned into their long form on Windows only, and only on a local drive
@@ -859,7 +861,6 @@ run	rename retry: on Windows a refused rename is retried up to 10 times after th
 run	renderTable escapes cells and still renders the gold name as the exact expected string
 run	restore --write: a byte-identical choice says nothing to restore and writes nothing
 run	restore --write: from original, prev and a dated name each give exactly that copy's bytes; each restore saves the file first, so a second restore undoes the first
-run	restore: a backup that is a symlink is not listed and cannot be restored (skipped where symlinks cannot be made)
 run	restore: a failure to list the backups exits 1 (like any unusable backup folder), writes nothing, and names the file by its base name
 run	restore: a plan prints the lines and writes nothing
 run	restore: legacy copies beside the file are listed and restorable by name
@@ -1154,7 +1155,6 @@ run	use-case-discovery csv: Azure file nests stories under their epic with an em
 run	use-case-discovery csv: Jira file has numbered ids, parents, repeated Label columns and the discovery trace
 run	use-case-discovery csv: a cell is always quoted, with a doubled quote and line breaks kept
 run	use-case-discovery csv: a cell that could run as a formula gets a single quote in front
-run	use-case-discovery csv: a linked input or output is refused
 run	use-case-discovery csv: items are ordered epic first, then its stories, then stories with no epic
 run	use-case-discovery csv: option parsing is strict
 run	use-case-discovery csv: run fails closed: bad input writes nothing and exits 1

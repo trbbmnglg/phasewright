@@ -6,7 +6,7 @@
     {
       "name": "phasewright",
       "source": "./",
-      "description": "9 skills and 3 agents: planning, requirements, discovery, commits, refactoring, error handling, performance, docs, prompt engineering, debugging."
+      "description": "19 skills and 3 agents: planning, requirements, discovery, commits, refactoring, error handling, performance, docs, prompt engineering, debugging, and the React, Vite, Tailwind, React Router, Express, SQLite, Vitest, Playwright, Testing Library and ESLint stack."
     },
     {
       "name": "phased-shipping",

@@ -1011,6 +1011,626 @@
           ]
         }
       }
+    },
+    {
+      "slug": "react-18",
+      "type": "skill",
+      "title": "React 18",
+      "summary": "React 18 rules for plain JS/JSX apps pinned to 18.x: Hooks, effects and when not to use one, cleanup and race conditions in hand-written data hooks, keys…",
+      "description": "React 18 rules for plain JS/JSX apps pinned to 18.x: Hooks, effects and when not to use one, cleanup and race conditions in hand-written data hooks, keys, state structure, controlled inputs, transitions, class error boundaries, StrictMode, code splitting, URL and HTML safety, accessibility. Fences off React 19-only APIs. Use when writing, reviewing or debugging React 18 components, hooks or effects. Not for React 19 projects, React Native, or framework-specific (Next.js) work.",
+      "tags": [
+        "react",
+        "react-18",
+        "hooks",
+        "frontend"
+      ],
+      "featured": false,
+      "order": 10,
+      "version": "1.0.0",
+      "license": "MIT",
+      "path": "skills/react-18",
+      "files": [
+        "skills/react-18/SKILL.md"
+      ],
+      "source_url": "https://github.com/trbbmnglg/phasewright/tree/main/skills/react-18",
+      "zip": "skill-react-18.zip",
+      "tools": {
+        "claude-code": {
+          "support": "full",
+          "install": [
+            "claude plugin marketplace add trbbmnglg/phasewright",
+            "claude plugin install phasewright@phasewright",
+            "Or copy skills/react-18 into .claude/skills/ (project) or ~/.claude/skills/ (personal)"
+          ]
+        },
+        "copilot": {
+          "support": "full",
+          "note": "VS Code reads .github/skills, .claude/skills and .agents/skills",
+          "install": [
+            "Copy skills/react-18 into .github/skills/ (project) or ~/.copilot/skills/ (personal)"
+          ]
+        },
+        "cursor": {
+          "support": "full",
+          "note": "Cursor reads .cursor/skills and .agents/skills",
+          "install": [
+            "Copy skills/react-18 into .cursor/skills/ (project) or ~/.cursor/skills/ (personal)"
+          ]
+        },
+        "codex": {
+          "support": "full",
+          "note": "Codex reads .agents/skills in the project and its parent folders up to the repo root, ~/.agents/skills and /etc/codex/skills",
+          "install": [
+            "Copy skills/react-18 into .agents/skills/ (project) or ~/.agents/skills/ (personal)"
+          ]
+        },
+        "antigravity": {
+          "support": "full",
+          "note": "Antigravity reads .agents/skills (the older .agent/skills still works); its CLI reads ~/.gemini/antigravity-cli/skills",
+          "install": [
+            "Copy skills/react-18 into .agents/skills/ (project) or ~/.gemini/config/skills/ (personal, App and IDE)",
+            "For the CLI, copy it into ~/.gemini/antigravity-cli/skills/"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "vite-6",
+      "type": "skill",
+      "title": "Vite 6",
+      "summary": "Vite 6 rules for plain JS/JSX single-page apps on Vite 6.4.x: the security floor and dev-server exposure, env variables and what reaches the browser bundle…",
+      "description": "Vite 6 rules for plain JS/JSX single-page apps on Vite 6.4.x: the security floor and dev-server exposure, env variables and what reaches the browser bundle, server.proxy for a local API, public and imported assets, base path, code splitting, build target, sourcemaps, React Fast Refresh limits, inline Vitest config, and what changes at Vite 7 and 8. Use when writing, reviewing or debugging vite.config.js, env files, the dev server or the production build in a Vite 6 project. Not for Vite 7 or 8 projects (Rolldown), server rendering, library mode, framework-specific setups, or writing the tests themselves.",
+      "tags": [
+        "vite",
+        "build",
+        "frontend",
+        "tooling"
+      ],
+      "featured": false,
+      "order": 11,
+      "version": "1.0.0",
+      "license": "MIT",
+      "path": "skills/vite-6",
+      "files": [
+        "skills/vite-6/SKILL.md"
+      ],
+      "source_url": "https://github.com/trbbmnglg/phasewright/tree/main/skills/vite-6",
+      "zip": "skill-vite-6.zip",
+      "tools": {
+        "claude-code": {
+          "support": "full",
+          "install": [
+            "claude plugin marketplace add trbbmnglg/phasewright",
+            "claude plugin install phasewright@phasewright",
+            "Or copy skills/vite-6 into .claude/skills/ (project) or ~/.claude/skills/ (personal)"
+          ]
+        },
+        "copilot": {
+          "support": "full",
+          "note": "VS Code reads .github/skills, .claude/skills and .agents/skills",
+          "install": [
+            "Copy skills/vite-6 into .github/skills/ (project) or ~/.copilot/skills/ (personal)"
+          ]
+        },
+        "cursor": {
+          "support": "full",
+          "note": "Cursor reads .cursor/skills and .agents/skills",
+          "install": [
+            "Copy skills/vite-6 into .cursor/skills/ (project) or ~/.cursor/skills/ (personal)"
+          ]
+        },
+        "codex": {
+          "support": "full",
+          "note": "Codex reads .agents/skills in the project and its parent folders up to the repo root, ~/.agents/skills and /etc/codex/skills",
+          "install": [
+            "Copy skills/vite-6 into .agents/skills/ (project) or ~/.agents/skills/ (personal)"
+          ]
+        },
+        "antigravity": {
+          "support": "full",
+          "note": "Antigravity reads .agents/skills (the older .agent/skills still works); its CLI reads ~/.gemini/antigravity-cli/skills",
+          "install": [
+            "Copy skills/vite-6 into .agents/skills/ (project) or ~/.gemini/config/skills/ (personal, App and IDE)",
+            "For the CLI, copy it into ~/.gemini/antigravity-cli/skills/"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "tailwind-css-3",
+      "type": "skill",
+      "title": "Tailwind CSS 3",
+      "summary": "Tailwind CSS 3 rules for plain JS/JSX React apps on Tailwind 3.4 with PostCSS: content globs, complete class names, theme.extend brand tokens, mobile-first…",
+      "description": "Tailwind CSS 3 rules for plain JS/JSX React apps on Tailwind 3.4 with PostCSS: content globs, complete class names, theme.extend brand tokens, mobile-first breakpoints, darkMode class and the no-flash setup, focus, contrast, motion and touch-target accessibility, @apply versus components, @layer, PostCSS order, class sorting. Fences off Tailwind 4 syntax. Use when writing, reviewing or debugging utility classes, tailwind.config.js or the CSS entry file in a Tailwind 3 project. Not for Tailwind 4 projects, other CSS frameworks, or general form and layout design.",
+      "tags": [
+        "tailwind",
+        "css",
+        "frontend",
+        "styling"
+      ],
+      "featured": false,
+      "order": 12,
+      "version": "1.0.0",
+      "license": "MIT",
+      "path": "skills/tailwind-css-3",
+      "files": [
+        "skills/tailwind-css-3/SKILL.md"
+      ],
+      "source_url": "https://github.com/trbbmnglg/phasewright/tree/main/skills/tailwind-css-3",
+      "zip": "skill-tailwind-css-3.zip",
+      "tools": {
+        "claude-code": {
+          "support": "full",
+          "install": [
+            "claude plugin marketplace add trbbmnglg/phasewright",
+            "claude plugin install phasewright@phasewright",
+            "Or copy skills/tailwind-css-3 into .claude/skills/ (project) or ~/.claude/skills/ (personal)"
+          ]
+        },
+        "copilot": {
+          "support": "full",
+          "note": "VS Code reads .github/skills, .claude/skills and .agents/skills",
+          "install": [
+            "Copy skills/tailwind-css-3 into .github/skills/ (project) or ~/.copilot/skills/ (personal)"
+          ]
+        },
+        "cursor": {
+          "support": "full",
+          "note": "Cursor reads .cursor/skills and .agents/skills",
+          "install": [
+            "Copy skills/tailwind-css-3 into .cursor/skills/ (project) or ~/.cursor/skills/ (personal)"
+          ]
+        },
+        "codex": {
+          "support": "full",
+          "note": "Codex reads .agents/skills in the project and its parent folders up to the repo root, ~/.agents/skills and /etc/codex/skills",
+          "install": [
+            "Copy skills/tailwind-css-3 into .agents/skills/ (project) or ~/.agents/skills/ (personal)"
+          ]
+        },
+        "antigravity": {
+          "support": "full",
+          "note": "Antigravity reads .agents/skills (the older .agent/skills still works); its CLI reads ~/.gemini/antigravity-cli/skills",
+          "install": [
+            "Copy skills/tailwind-css-3 into .agents/skills/ (project) or ~/.gemini/config/skills/ (personal, App and IDE)",
+            "For the CLI, copy it into ~/.gemini/antigravity-cli/skills/"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "react-router-7",
+      "type": "skill",
+      "title": "React Router 7",
+      "summary": "React Router 7 rules for plain JS/JSX apps on React 18 that use declarative (component) mode: BrowserRouter, Routes and Route, nested and layout routes…",
+      "description": "React Router 7 rules for plain JS/JSX apps on React 18 that use declarative (component) mode: BrowserRouter, Routes and Route, nested and layout routes, Outlet, Link and NavLink, useNavigate and Navigate, URL and search params, route guards, safe redirects, 404 routes, error boundaries around routes, lazy routes, scroll handling, testing with MemoryRouter. Fences off data-router and framework-mode APIs and the v8 changes. Use when writing, reviewing or debugging routing code in an app on react-router 7.x. Not for react-router 6 or 8, data routers (createBrowserRouter, loaders, actions), framework mode, or server rendering.",
+      "tags": [
+        "react-router",
+        "routing",
+        "react",
+        "frontend"
+      ],
+      "featured": false,
+      "order": 13,
+      "version": "1.0.0",
+      "license": "MIT",
+      "path": "skills/react-router-7",
+      "files": [
+        "skills/react-router-7/SKILL.md"
+      ],
+      "source_url": "https://github.com/trbbmnglg/phasewright/tree/main/skills/react-router-7",
+      "zip": "skill-react-router-7.zip",
+      "tools": {
+        "claude-code": {
+          "support": "full",
+          "install": [
+            "claude plugin marketplace add trbbmnglg/phasewright",
+            "claude plugin install phasewright@phasewright",
+            "Or copy skills/react-router-7 into .claude/skills/ (project) or ~/.claude/skills/ (personal)"
+          ]
+        },
+        "copilot": {
+          "support": "full",
+          "note": "VS Code reads .github/skills, .claude/skills and .agents/skills",
+          "install": [
+            "Copy skills/react-router-7 into .github/skills/ (project) or ~/.copilot/skills/ (personal)"
+          ]
+        },
+        "cursor": {
+          "support": "full",
+          "note": "Cursor reads .cursor/skills and .agents/skills",
+          "install": [
+            "Copy skills/react-router-7 into .cursor/skills/ (project) or ~/.cursor/skills/ (personal)"
+          ]
+        },
+        "codex": {
+          "support": "full",
+          "note": "Codex reads .agents/skills in the project and its parent folders up to the repo root, ~/.agents/skills and /etc/codex/skills",
+          "install": [
+            "Copy skills/react-router-7 into .agents/skills/ (project) or ~/.agents/skills/ (personal)"
+          ]
+        },
+        "antigravity": {
+          "support": "full",
+          "note": "Antigravity reads .agents/skills (the older .agent/skills still works); its CLI reads ~/.gemini/antigravity-cli/skills",
+          "install": [
+            "Copy skills/react-router-7 into .agents/skills/ (project) or ~/.gemini/config/skills/ (personal, App and IDE)",
+            "For the CLI, copy it into ~/.gemini/antigravity-cli/skills/"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "express-5",
+      "type": "skill",
+      "title": "Node.js 22+ with Express 5",
+      "summary": "Node.js 22+ with Express 5 rules for plain JavaScript ES module API servers: the v4-to-v5 changes (path syntax, async errors, removed signatures, query…",
+      "description": "Node.js 22+ with Express 5 rules for plain JavaScript ES module API servers: the v4-to-v5 changes (path syntax, async errors, removed signatures, query parser), the 404 and error handler, input validation, body limits, security headers, CORS, trust proxy, files and uploads, outbound requests, shutdown, config and tests, each with its Node version gate. Use when writing, reviewing or upgrading Express 5 routes, middleware or server startup. Not for Express 4 apps, other web frameworks, browser code or database access.",
+      "tags": [
+        "express",
+        "nodejs",
+        "api",
+        "backend"
+      ],
+      "featured": false,
+      "order": 14,
+      "version": "1.0.0",
+      "license": "MIT",
+      "path": "skills/express-5",
+      "files": [
+        "skills/express-5/SKILL.md"
+      ],
+      "source_url": "https://github.com/trbbmnglg/phasewright/tree/main/skills/express-5",
+      "zip": "skill-express-5.zip",
+      "tools": {
+        "claude-code": {
+          "support": "full",
+          "install": [
+            "claude plugin marketplace add trbbmnglg/phasewright",
+            "claude plugin install phasewright@phasewright",
+            "Or copy skills/express-5 into .claude/skills/ (project) or ~/.claude/skills/ (personal)"
+          ]
+        },
+        "copilot": {
+          "support": "full",
+          "note": "VS Code reads .github/skills, .claude/skills and .agents/skills",
+          "install": [
+            "Copy skills/express-5 into .github/skills/ (project) or ~/.copilot/skills/ (personal)"
+          ]
+        },
+        "cursor": {
+          "support": "full",
+          "note": "Cursor reads .cursor/skills and .agents/skills",
+          "install": [
+            "Copy skills/express-5 into .cursor/skills/ (project) or ~/.cursor/skills/ (personal)"
+          ]
+        },
+        "codex": {
+          "support": "full",
+          "note": "Codex reads .agents/skills in the project and its parent folders up to the repo root, ~/.agents/skills and /etc/codex/skills",
+          "install": [
+            "Copy skills/express-5 into .agents/skills/ (project) or ~/.agents/skills/ (personal)"
+          ]
+        },
+        "antigravity": {
+          "support": "full",
+          "note": "Antigravity reads .agents/skills (the older .agent/skills still works); its CLI reads ~/.gemini/antigravity-cli/skills",
+          "install": [
+            "Copy skills/express-5 into .agents/skills/ (project) or ~/.gemini/config/skills/ (personal, App and IDE)",
+            "For the CLI, copy it into ~/.gemini/antigravity-cli/skills/"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "sqlite",
+      "type": "skill",
+      "title": "SQLite from Node.js",
+      "summary": "SQLite from Node.js rules for plain JavaScript ES module apps, node:sqlite (DatabaseSync) first: its experimental and release-candidate status, the defaults…",
+      "description": "SQLite from Node.js rules for plain JavaScript ES module apps, node:sqlite (DatabaseSync) first: its experimental and release-candidate status, the defaults that differ from SQLite and better-sqlite3 (foreign keys on, busy timeout 0, no transaction helper, numbers stored as REAL, undefined throws), bound parameters, connection setup, WAL, transactions, STRICT schemas, migrations, backups, untrusted input, tests, and when better-sqlite3 is still the better choice. Use when writing, reviewing or migrating SQLite code or schema in Node. Not for other databases, ORMs or browser SQLite.",
+      "tags": [
+        "sqlite",
+        "database",
+        "nodejs",
+        "backend"
+      ],
+      "featured": false,
+      "order": 15,
+      "version": "1.0.0",
+      "license": "MIT",
+      "path": "skills/sqlite",
+      "files": [
+        "skills/sqlite/SKILL.md"
+      ],
+      "source_url": "https://github.com/trbbmnglg/phasewright/tree/main/skills/sqlite",
+      "zip": "skill-sqlite.zip",
+      "tools": {
+        "claude-code": {
+          "support": "full",
+          "install": [
+            "claude plugin marketplace add trbbmnglg/phasewright",
+            "claude plugin install phasewright@phasewright",
+            "Or copy skills/sqlite into .claude/skills/ (project) or ~/.claude/skills/ (personal)"
+          ]
+        },
+        "copilot": {
+          "support": "full",
+          "note": "VS Code reads .github/skills, .claude/skills and .agents/skills",
+          "install": [
+            "Copy skills/sqlite into .github/skills/ (project) or ~/.copilot/skills/ (personal)"
+          ]
+        },
+        "cursor": {
+          "support": "full",
+          "note": "Cursor reads .cursor/skills and .agents/skills",
+          "install": [
+            "Copy skills/sqlite into .cursor/skills/ (project) or ~/.cursor/skills/ (personal)"
+          ]
+        },
+        "codex": {
+          "support": "full",
+          "note": "Codex reads .agents/skills in the project and its parent folders up to the repo root, ~/.agents/skills and /etc/codex/skills",
+          "install": [
+            "Copy skills/sqlite into .agents/skills/ (project) or ~/.agents/skills/ (personal)"
+          ]
+        },
+        "antigravity": {
+          "support": "full",
+          "note": "Antigravity reads .agents/skills (the older .agent/skills still works); its CLI reads ~/.gemini/antigravity-cli/skills",
+          "install": [
+            "Copy skills/sqlite into .agents/skills/ (project) or ~/.gemini/config/skills/ (personal, App and IDE)",
+            "For the CLI, copy it into ~/.gemini/antigravity-cli/skills/"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "vitest-5",
+      "type": "skill",
+      "title": "Vitest 5",
+      "summary": "Vitest 5 rules for plain JS/JSX projects on Vite 6.4+ and Node 22.12+: the 4-to-5 changes (mock defaults, vi.mock placement, awaited assertions, report…",
+      "description": "Vitest 5 rules for plain JS/JSX projects on Vite 6.4+ and Node 22.12+: the 4-to-5 changes (mock defaults, vi.mock placement, awaited assertions, report folder, coverage paths, fake timers), run commands, jsdom per test file, mocks and spies, fake timers, Express and node:sqlite tests, coverage, snapshots, flaky and order-dependent tests, each with its version gate. Use when writing, reviewing, configuring or upgrading Vitest 5 tests. Not for Vitest 4 or older, Jest, Browser Mode, Playwright end-to-end tests, or Testing Library queries.",
+      "tags": [
+        "vitest",
+        "testing",
+        "unit-tests",
+        "tooling"
+      ],
+      "featured": false,
+      "order": 16,
+      "version": "1.0.0",
+      "license": "MIT",
+      "path": "skills/vitest-5",
+      "files": [
+        "skills/vitest-5/SKILL.md"
+      ],
+      "source_url": "https://github.com/trbbmnglg/phasewright/tree/main/skills/vitest-5",
+      "zip": "skill-vitest-5.zip",
+      "tools": {
+        "claude-code": {
+          "support": "full",
+          "install": [
+            "claude plugin marketplace add trbbmnglg/phasewright",
+            "claude plugin install phasewright@phasewright",
+            "Or copy skills/vitest-5 into .claude/skills/ (project) or ~/.claude/skills/ (personal)"
+          ]
+        },
+        "copilot": {
+          "support": "full",
+          "note": "VS Code reads .github/skills, .claude/skills and .agents/skills",
+          "install": [
+            "Copy skills/vitest-5 into .github/skills/ (project) or ~/.copilot/skills/ (personal)"
+          ]
+        },
+        "cursor": {
+          "support": "full",
+          "note": "Cursor reads .cursor/skills and .agents/skills",
+          "install": [
+            "Copy skills/vitest-5 into .cursor/skills/ (project) or ~/.cursor/skills/ (personal)"
+          ]
+        },
+        "codex": {
+          "support": "full",
+          "note": "Codex reads .agents/skills in the project and its parent folders up to the repo root, ~/.agents/skills and /etc/codex/skills",
+          "install": [
+            "Copy skills/vitest-5 into .agents/skills/ (project) or ~/.agents/skills/ (personal)"
+          ]
+        },
+        "antigravity": {
+          "support": "full",
+          "note": "Antigravity reads .agents/skills (the older .agent/skills still works); its CLI reads ~/.gemini/antigravity-cli/skills",
+          "install": [
+            "Copy skills/vitest-5 into .agents/skills/ (project) or ~/.gemini/config/skills/ (personal, App and IDE)",
+            "For the CLI, copy it into ~/.gemini/antigravity-cli/skills/"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "playwright",
+      "type": "skill",
+      "title": "Playwright Test",
+      "summary": "Playwright Test rules for plain JS end-to-end suites pinned to @playwright/test 1.63, with the 1.64 and 1.65 features fenced off: locators, web-first…",
+      "description": "Playwright Test rules for plain JS end-to-end suites pinned to @playwright/test 1.63, with the 1.64 and 1.65 features fenced off: locators, web-first assertions, test isolation, workers and locks with one shared database, serial mode, webServer, saved login state, retries and traces, dialogs and downloads, clock, screenshots, accessibility scans, the Edge channel. Use when writing, reviewing, debugging or upgrading Playwright specs and config. Not for unit or component tests, other end-to-end tools, or browser automation outside the test runner.",
+      "tags": [
+        "playwright",
+        "e2e",
+        "testing",
+        "browser"
+      ],
+      "featured": false,
+      "order": 17,
+      "version": "1.0.0",
+      "license": "MIT",
+      "path": "skills/playwright",
+      "files": [
+        "skills/playwright/SKILL.md"
+      ],
+      "source_url": "https://github.com/trbbmnglg/phasewright/tree/main/skills/playwright",
+      "zip": "skill-playwright.zip",
+      "tools": {
+        "claude-code": {
+          "support": "full",
+          "install": [
+            "claude plugin marketplace add trbbmnglg/phasewright",
+            "claude plugin install phasewright@phasewright",
+            "Or copy skills/playwright into .claude/skills/ (project) or ~/.claude/skills/ (personal)"
+          ]
+        },
+        "copilot": {
+          "support": "full",
+          "note": "VS Code reads .github/skills, .claude/skills and .agents/skills",
+          "install": [
+            "Copy skills/playwright into .github/skills/ (project) or ~/.copilot/skills/ (personal)"
+          ]
+        },
+        "cursor": {
+          "support": "full",
+          "note": "Cursor reads .cursor/skills and .agents/skills",
+          "install": [
+            "Copy skills/playwright into .cursor/skills/ (project) or ~/.cursor/skills/ (personal)"
+          ]
+        },
+        "codex": {
+          "support": "full",
+          "note": "Codex reads .agents/skills in the project and its parent folders up to the repo root, ~/.agents/skills and /etc/codex/skills",
+          "install": [
+            "Copy skills/playwright into .agents/skills/ (project) or ~/.agents/skills/ (personal)"
+          ]
+        },
+        "antigravity": {
+          "support": "full",
+          "note": "Antigravity reads .agents/skills (the older .agent/skills still works); its CLI reads ~/.gemini/antigravity-cli/skills",
+          "install": [
+            "Copy skills/playwright into .agents/skills/ (project) or ~/.gemini/config/skills/ (personal, App and IDE)",
+            "For the CLI, copy it into ~/.gemini/antigravity-cli/skills/"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "testing-library",
+      "type": "skill",
+      "title": "Testing Library for React",
+      "summary": "Testing Library rules for React component tests in plain JS/JSX run by Vitest in jsdom: query priority (role, label, text, test id), screen…",
+      "description": "Testing Library rules for React component tests in plain JS/JSX run by Vitest in jsdom: query priority (role, label, text, test id), screen, getBy/queryBy/findBy, waitFor, user-event 14 (setup, await), jest-dom matchers and their version pairing, wrappers for providers, renderHook, fake timers under Vitest, act, what jsdom cannot test, and the ESLint plugin. Use when writing, reviewing or debugging React component tests. Not for Vitest configuration, Playwright end-to-end tests, server or API tests, or class-component internals.",
+      "tags": [
+        "testing-library",
+        "react",
+        "testing",
+        "accessibility"
+      ],
+      "featured": false,
+      "order": 18,
+      "version": "1.0.0",
+      "license": "MIT",
+      "path": "skills/testing-library",
+      "files": [
+        "skills/testing-library/SKILL.md"
+      ],
+      "source_url": "https://github.com/trbbmnglg/phasewright/tree/main/skills/testing-library",
+      "zip": "skill-testing-library.zip",
+      "tools": {
+        "claude-code": {
+          "support": "full",
+          "install": [
+            "claude plugin marketplace add trbbmnglg/phasewright",
+            "claude plugin install phasewright@phasewright",
+            "Or copy skills/testing-library into .claude/skills/ (project) or ~/.claude/skills/ (personal)"
+          ]
+        },
+        "copilot": {
+          "support": "full",
+          "note": "VS Code reads .github/skills, .claude/skills and .agents/skills",
+          "install": [
+            "Copy skills/testing-library into .github/skills/ (project) or ~/.copilot/skills/ (personal)"
+          ]
+        },
+        "cursor": {
+          "support": "full",
+          "note": "Cursor reads .cursor/skills and .agents/skills",
+          "install": [
+            "Copy skills/testing-library into .cursor/skills/ (project) or ~/.cursor/skills/ (personal)"
+          ]
+        },
+        "codex": {
+          "support": "full",
+          "note": "Codex reads .agents/skills in the project and its parent folders up to the repo root, ~/.agents/skills and /etc/codex/skills",
+          "install": [
+            "Copy skills/testing-library into .agents/skills/ (project) or ~/.agents/skills/ (personal)"
+          ]
+        },
+        "antigravity": {
+          "support": "full",
+          "note": "Antigravity reads .agents/skills (the older .agent/skills still works); its CLI reads ~/.gemini/antigravity-cli/skills",
+          "install": [
+            "Copy skills/testing-library into .agents/skills/ (project) or ~/.gemini/config/skills/ (personal, App and IDE)",
+            "For the CLI, copy it into ~/.gemini/antigravity-cli/skills/"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "eslint",
+      "type": "skill",
+      "title": "ESLint Flat Config",
+      "summary": "ESLint flat-config rules for plain JS and JSX React projects: which major to run (8 and 9 are end of life, 10 removes eslintrc), the eslint-plugin-react…",
+      "description": "ESLint flat-config rules for plain JS and JSX React projects: which major to run (8 and 9 are end of life, 10 removes eslintrc), the eslint-plugin-react conflict with ESLint 10 and the two ways out, migrating a legacy .eslintrc.cjs, defineConfig and globalIgnores, file-scoped globals, the React hooks, refresh, testing-library and Playwright plugins, the --ext and --max-warnings flags, caching. Use when writing, migrating, reviewing or upgrading ESLint config and lint scripts. Not for TypeScript type-aware linting, formatter setup, or other linters.",
+      "tags": [
+        "eslint",
+        "linting",
+        "flat-config",
+        "tooling"
+      ],
+      "featured": false,
+      "order": 19,
+      "version": "1.0.0",
+      "license": "MIT",
+      "path": "skills/eslint",
+      "files": [
+        "skills/eslint/SKILL.md"
+      ],
+      "source_url": "https://github.com/trbbmnglg/phasewright/tree/main/skills/eslint",
+      "zip": "skill-eslint.zip",
+      "tools": {
+        "claude-code": {
+          "support": "full",
+          "install": [
+            "claude plugin marketplace add trbbmnglg/phasewright",
+            "claude plugin install phasewright@phasewright",
+            "Or copy skills/eslint into .claude/skills/ (project) or ~/.claude/skills/ (personal)"
+          ]
+        },
+        "copilot": {
+          "support": "full",
+          "note": "VS Code reads .github/skills, .claude/skills and .agents/skills",
+          "install": [
+            "Copy skills/eslint into .github/skills/ (project) or ~/.copilot/skills/ (personal)"
+          ]
+        },
+        "cursor": {
+          "support": "full",
+          "note": "Cursor reads .cursor/skills and .agents/skills",
+          "install": [
+            "Copy skills/eslint into .cursor/skills/ (project) or ~/.cursor/skills/ (personal)"
+          ]
+        },
+        "codex": {
+          "support": "full",
+          "note": "Codex reads .agents/skills in the project and its parent folders up to the repo root, ~/.agents/skills and /etc/codex/skills",
+          "install": [
+            "Copy skills/eslint into .agents/skills/ (project) or ~/.agents/skills/ (personal)"
+          ]
+        },
+        "antigravity": {
+          "support": "full",
+          "note": "Antigravity reads .agents/skills (the older .agent/skills still works); its CLI reads ~/.gemini/antigravity-cli/skills",
+          "install": [
+            "Copy skills/eslint into .agents/skills/ (project) or ~/.gemini/config/skills/ (personal, App and IDE)",
+            "For the CLI, copy it into ~/.gemini/antigravity-cli/skills/"
+          ]
+        }
+      }
     }
   ]
 }

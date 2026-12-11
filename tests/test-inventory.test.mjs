@@ -363,7 +363,16 @@ const LIVE_LINUX = [
 ];
 // ship.mjs ends a command's process group after it exits; Windows has no process groups, so that test runs on Linux only.
 const POSIX_GROUP = "fix round 4 (7r), M2: a job left running by a command dies with its process group (POSIX, the real bash)";
-const LINUX_ONLY = [JQ_TEST, ZIP_TEST, ...LIVE_LINUX, POSIX_GROUP];
+// These five make a symbolic link, which Windows allows only with Developer Mode (or an elevated shell); each one skips itself where it cannot
+// (the name says so). A machine with the permission runs them and `--check` prints a note, it does not fail; Linux CI always runs them.
+const SYMLINK_TESTS = [
+  "backups: a .gitignore that is a folder or a link fails closed (exit 1, nothing written; the link part is skipped where links cannot be made)",
+  "backups: a .original that is a symlink is refused and its target is never written (skipped where symlinks cannot be made)",
+  "free-resources bin: the peaks store refuses a link and leaves its target alone",
+  "restore: a backup that is a symlink is not listed and cannot be restored (skipped where symlinks cannot be made)",
+  "use-case-discovery csv: a linked input or output is refused",
+];
+const LINUX_ONLY = [JQ_TEST, ZIP_TEST, ...LIVE_LINUX, POSIX_GROUP, ...SYMLINK_TESTS];
 const PER_PLATFORM = { ...Object.fromEntries(LINUX_SKIPS.map((n) => [n, "linux:skip,win32:run"])), ...Object.fromEntries(LINUX_ONLY.map((n) => [n, "linux:run,win32:skip"])) };
 
 test("inventory: the real tests/inventory.txt is well formed, and its header count is its number of lines", () => {
@@ -386,7 +395,7 @@ test("inventory: the real tests/inventory.txt is well formed, and its header cou
     "a file with an allowlisted name that holds binary bytes or is not text is skipped and never printed",
     "the last check is its own safety net: with the file scan removed, a secret in a workflow name still stops the run",
   ]) assert.equal(listed.get(name), "run", name);
-  // No test is skipped everywhere. These eight are skipped on one platform only, and adding one more means changing this list on purpose.
+  // No test is skipped everywhere. These thirteen are skipped on one platform only, and adding one more means changing this list on purpose.
   assert.deepEqual(Object.fromEntries(items.filter((i) => i.status !== "run").map((i) => [i.name, i.status])), PER_PLATFORM);
 });
 

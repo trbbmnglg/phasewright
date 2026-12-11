@@ -8,7 +8,7 @@
     {
       "name": "phasewright",
       "source": ".",
-      "description": "9 skills for planning, requirements, discovery, commits, refactoring, error handling, performance, docs and prompt engineering."
+      "description": "19 skills for planning, requirements, discovery, commits, refactoring, error handling, performance, docs, prompt engineering and the React, Vite, Tailwind, React Router, Express, SQLite, Vitest, Playwright, Testing Library and ESLint stack."
     },
     {
       "name": "phased-shipping",

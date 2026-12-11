@@ -15,6 +15,16 @@ Plain Markdown skills and agents you can read, copy and adapt ([README](https://
 | `performance` | Render, fetch and query patterns for web apps ([SKILL.md](https://github.com/trbbmnglg/phasewright/blob/main/skills/performance/SKILL.md)) |
 | `commits` | Conventional Commits types, scopes and splitting rules ([SKILL.md](https://github.com/trbbmnglg/phasewright/blob/main/skills/commits/SKILL.md)) |
 | `use-case-discovery` | Design Thinking discovery: evidence to pain points, ranked use cases, user stories and metrics, with Jira and Azure DevOps import files ([SKILL.md](https://github.com/trbbmnglg/phasewright/blob/main/skills/use-case-discovery/SKILL.md)) |
+| `react-18` | React 18 rules: hooks, effects, state, keys, Suspense, error boundaries and what changes in 19 ([SKILL.md](https://github.com/trbbmnglg/phasewright/blob/main/skills/react-18/SKILL.md)) |
+| `vite-6` | Vite 6 config, env variables, dev proxy, builds and plugins, with the dev-server security floor ([SKILL.md](https://github.com/trbbmnglg/phasewright/blob/main/skills/vite-6/SKILL.md)) |
+| `tailwind-css-3` | Tailwind CSS 3 config, content globs, dark mode, class generation and Tailwind 4 traps ([SKILL.md](https://github.com/trbbmnglg/phasewright/blob/main/skills/tailwind-css-3/SKILL.md)) |
+| `react-router-7` | React Router 7 in component mode: routes, links, params and errors, with version traps ([SKILL.md](https://github.com/trbbmnglg/phasewright/blob/main/skills/react-router-7/SKILL.md)) |
+| `express-5` | Node 22+ with Express 5: async errors, routing syntax, validation, security headers and shutdown ([SKILL.md](https://github.com/trbbmnglg/phasewright/blob/main/skills/express-5/SKILL.md)) |
+| `sqlite` | SQLite with node:sqlite: prepared statements, transactions, pragmas, migrations and backups ([SKILL.md](https://github.com/trbbmnglg/phasewright/blob/main/skills/sqlite/SKILL.md)) |
+| `vitest-5` | Vitest 5 rules and the 4-to-5 changes: mocks, timers, environments and coverage ([SKILL.md](https://github.com/trbbmnglg/phasewright/blob/main/skills/vitest-5/SKILL.md)) |
+| `playwright` | Playwright 1.63 end-to-end tests: locators, assertions, fixtures, webServer, traces and flaky tests ([SKILL.md](https://github.com/trbbmnglg/phasewright/blob/main/skills/playwright/SKILL.md)) |
+| `testing-library` | Testing Library for React: query priority, user-event, async queries, jest-dom and fake timers ([SKILL.md](https://github.com/trbbmnglg/phasewright/blob/main/skills/testing-library/SKILL.md)) |
+| `eslint` | ESLint flat config for React, hooks, Testing Library and Playwright, and the move off eslintrc ([SKILL.md](https://github.com/trbbmnglg/phasewright/blob/main/skills/eslint/SKILL.md)) |
 
 | Agent | File |
 |---|---|
@@ -39,6 +49,7 @@ Or copy a skill folder into `.claude/skills/` (project) or `~/.claude/skills/` (
 
 - [v1.0.0 Allacapan](Release-1.0.0-Allacapan), 2026-10-22: the skills and agents above, and the catalogue.
 - [v1.0.1 Aparri](Release-1.0.1-Aparri), 2026-10-23: fixes item summaries that were cut off mid-word ([releases.json](https://github.com/trbbmnglg/phasewright/blob/main/releases.json)).
+- [v1.2.0 Buguey](Release-1.2.0-Buguey), 2026-12-11: ten stack skills (React 18, Vite 6, Tailwind CSS 3, React Router 7, Express 5, SQLite, Vitest 5, Playwright, Testing Library, ESLint).
 
 ## Limits
 

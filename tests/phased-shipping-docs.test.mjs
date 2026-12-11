@@ -733,7 +733,7 @@ test("phase 7d1c: every agent in agents/ is counted everywhere, the guard has fo
     assert.doesNotMatch(doc, new RegExp(`\\b(${wrong.join("|")}) (guarded )?agents\\b`, "i"), `${file} counts the agents wrongly (there are ${agents.length})`);
   }
   // The repo's own agents/ folder is a different thing and keeps its own count.
-  assert.ok(repoText(".claude-plugin", "marketplace.json").includes("9 skills and 3 agents"));
+  assert.ok(repoText(".claude-plugin", "marketplace.json").includes("19 skills and 3 agents"));
   assert.equal(readdirSync(join(REPO, "agents", "claude")).filter((f) => f.endsWith(".md")).length, 3);
 });
 
@@ -1410,7 +1410,7 @@ test("fix round 3 (7r), M3: every ship block and ship line in the README, the ru
   assert.ok(run.includes("HEAD is not on origin, and origin's branches and tags were as before at each of its ref checks (it can't see a push that left no ref changed at those moments, which can still have started CI)"));
 });
 
-test("fix round 5 (7r): the docs say a passing check is never rolled back, that a program which detaches itself can push after the last ref check, what the lockfile exemption skips, and that v1.2.0 is built so far", () => {
+test("fix round 5 (7r): the docs say a passing check is never rolled back, that a program which detaches itself can push after the last ref check, what the lockfile exemption skips, and that the v1.2.0 page says it shipped", () => {
   const readme = text("README.md");
   const ship = readme.slice(readme.indexOf("## One-approval ship"), readme.indexOf("## Speed"));
   assert.ok(ship.includes("**Only a failing check rolls back.**"));
@@ -1424,7 +1424,7 @@ test("fix round 5 (7r): the docs say a passing check is never rolled back, that 
   const speed = repoText("docs", "wiki", "Speed.md");
   assert.ok(speed.includes("a program that detaches itself") && !speed.includes("after a check the rollback lines run first"));
   const release = repoText("docs", "wiki", "Release-1.2.0-Buguey.md");
-  assert.ok(release.includes("## What shipped\n\nBuilt so far (the release is in progress):"), "the heading stays, the lead says it is in progress");
+  assert.ok(release.includes("Shipped on 2026-12-11") && release.includes("## What shipped\n\n- **Ten stack skills**"), "the page says it shipped, and the heading stays");
 });
 
 test("fix round 6 (7r): the docs say exactly which exits report the steps and HEAD, how a shell's -c is read, and the run skill relays a ref change reported with exit 4", () => {

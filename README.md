@@ -3,7 +3,7 @@
 Skills, agents and plugins that keep AI-assisted coding work small, checked and reversible.
 
 <!-- whats-new:start -->
-> **Work in progress.** Phasewright is built in the open. Release v1.2.0 (Buguey) is being built, so interfaces and file formats may still change; see [Releases](#releases).
+> **Under active development.** Interfaces and file formats may still change; see [Releases](#releases).
 
 ## What's new
 
@@ -71,6 +71,16 @@ Everything here is a plain Markdown file or folder you can read, copy and adapt.
 | `performance` | Render, fetch and query patterns for web apps |
 | `commits` | Conventional Commits types, scopes and splitting rules |
 | `use-case-discovery` | Design Thinking discovery: evidence to pain points, ranked use cases, user stories and metrics, with Jira and Azure DevOps import files |
+| `react-18` | React 18 rules: hooks, effects, state, keys, Suspense, error boundaries and what changes in 19 |
+| `vite-6` | Vite 6 config, env variables, dev proxy, builds and plugins, with the dev-server security floor |
+| `tailwind-css-3` | Tailwind CSS 3 config, content globs, dark mode, class generation and Tailwind 4 traps |
+| `react-router-7` | React Router 7 in component mode: routes, links, params and errors, with version traps |
+| `express-5` | Node 22+ with Express 5: async errors, routing syntax, validation, security headers and shutdown |
+| `sqlite` | SQLite with node:sqlite: prepared statements, transactions, pragmas, migrations and backups |
+| `vitest-5` | Vitest 5 rules and the 4-to-5 changes: mocks, timers, environments and coverage |
+| `playwright` | Playwright 1.63 end-to-end tests: locators, assertions, fixtures, webServer, traces and flaky tests |
+| `testing-library` | Testing Library for React: query priority, user-event, async queries, jest-dom and fake timers |
+| `eslint` | ESLint flat config for React, hooks, Testing Library and Playwright, and the move off eslintrc |
 
 **Agents** (`agents/claude/`), each a single Markdown file: `debugger`, `prompt-engineer`, `docs-writer`.
 
@@ -154,8 +164,8 @@ Releases are numbered by version and named. The version is the git tag.
 | v1.1.0 | Baggao | shipped | Trust and guardrails, the free-resources plugin, a local dashboard, the README, the footprint budget, supply-chain signals, rewritten refactoring and business-analyst skills, and OpenAI Codex and Google Antigravity install support. |
 | v1.1.1 | Ballesteros | shipped | Adds the use-case-discovery skill, a Design Thinking discovery from evidence to use cases, user stories and metrics, and removes the project-board tooling. |
 | v1.1.2 | Calayan | shipped | The free-resources plugin can stop the left-over dev tools you pick, after checking each again, and its report adds an analysis, Linux and protected lists for organizations. |
-| v1.2.0 | Buguey | in progress | Evals, reviewer agents, security checks by default, trustworthy history, operate and rollout, plan import, a test-first gate, more harnesses and new skills. |
-| v1.3.0 | Camalaniugan | planned | Privacy and governance packs. |
+| v1.2.0 | Buguey | shipped | Ten stack skills (React 18, Vite 6, Tailwind CSS 3, React Router 7, Node with Express 5, SQLite, Vitest 5, Playwright, Testing Library and ESLint), one-approval shipping in phased-shipping 0.12 and a corrected Library skills pass. |
+| v1.3.0 | Camalaniugan | planned | The rest of the v1.2.0 plan (evals, reviewer agents, security checks by default, trustworthy history, operate and rollout, plan import, a test-first gate, more harnesses) and privacy and governance packs. |
 | v1.4.0 | $\color{#D4AF37}{\textbf{Gattaran}}$ | planned | The sensitive-information guard and the loop-guard plugin. |
 | v1.5.0 | Gonzaga | planned | The dependency upkeep plugin. |
 | v1.6.0 | Lal-lo | planned | Tech-stack packs and deployment platform packs. |
